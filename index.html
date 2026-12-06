@@ -11,6 +11,9 @@
 html{scroll-behavior:smooth}
 img{max-width:100%;height:auto}
 .v-mob{display:none}
+@keyframes slidefade{0%{opacity:0}6%{opacity:1}31%{opacity:1}37%{opacity:0}100%{opacity:0}}
+.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:slidefade 20s infinite}
+
 @media (max-width: 760px){.v-desk{display:none}.v-mob{display:block}}
 
 body{margin:0}
@@ -106,6 +109,13 @@ a{color:#141414}a:hover{color:#555}
 <details class="acc" style="border-bottom: 1.5px solid #141414"><summary>Wo hört Osteopathie auf?</summary><div><b>Manchmal ist die beste Behandlung eine andere Untersuchung.</b> Mein tierärztliches Wissen sagt mir, wann etwas anderes nötig ist. Dann sage ich Ihnen das und stimme mich gern mit Ihrer Haustierärztin ab.</div></details>
 </div>
 </div>
+</section>
+
+<section aria-label="Bilder aus der Praxis" style="position: relative; height: 620px; overflow: hidden; background: #141414">
+<img class="slide" src="assets/slide-1.jpg" alt="Barbara tastet das Bein eines Pferdes ab" style="object-position: center 62%; animation-delay: 0s">
+<img class="slide" src="assets/slide-2.jpg" alt="Barbara legt die Hand auf die Stirn eines Pferdes" style="object-position: 60% center; animation-delay: 5s">
+<img class="slide" src="assets/slide-3.jpg" alt="Eine Hand liegt auf dem Rücken eines Pferdes" style="object-position: 60% center; animation-delay: 10s">
+<img class="slide" src="assets/slide-4.jpg" alt="Barbara behandelt den Hals eines Pferdes im Stall" style="object-position: 45% center; animation-delay: 15s">
 </section>
 
 <section id="angebot" style="background: #F6E19A">
@@ -277,6 +287,13 @@ a{color:#141414}a:hover{color:#555}
 <details class="acc"><summary>Wie arbeite ich?</summary><div>Mit meinen Händen: Gelenke, Muskeln und Faszien. Sanft, ohne Brechstange und im Tempo des Pferdes.</div></details>
 <details class="acc" style="border-bottom: 1.5px solid #141414"><summary>Wo hört Osteopathie auf?</summary><div><b>Manchmal ist die beste Behandlung eine andere Untersuchung.</b> Dann sage ich Ihnen das und stimme mich gern mit Ihrer Haustierärztin ab.</div></details>
 </div>
+</section>
+
+<section aria-label="Bilder aus der Praxis" style="position: relative; height: 390px; overflow: hidden; background: #141414">
+<img class="slide" src="assets/slide-1.jpg" alt="Barbara tastet das Bein eines Pferdes ab" style="object-position: center 62%; animation-delay: 0s">
+<img class="slide" src="assets/slide-2.jpg" alt="Barbara legt die Hand auf die Stirn eines Pferdes" style="object-position: 60% center; animation-delay: 5s">
+<img class="slide" src="assets/slide-3.jpg" alt="Eine Hand liegt auf dem Rücken eines Pferdes" style="object-position: 60% center; animation-delay: 10s">
+<img class="slide" src="assets/slide-4.jpg" alt="Barbara behandelt den Hals eines Pferdes im Stall" style="object-position: 45% center; animation-delay: 15s">
 </section>
 
 <section id="m-angebot" style="background: #F6E19A; padding: 72px 22px; display: flex; flex-direction: column; gap: 20px; font-size: 19px; line-height: 1.45">
